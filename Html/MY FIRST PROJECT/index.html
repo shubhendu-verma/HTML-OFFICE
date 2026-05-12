@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>शुभ वैदिक ज्योतिष - Personal AI Horoscope</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>शुभ वैदिक ज्योतिष</h1>
+            <p class="subtitle">Personalized Indian Horoscope</p>
+        </header>
+
+        <form id="horoscopeForm">
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="dob">Date of Birth</label>
+                <input type="date" id="dob" required>
+            </div>
+
+            <div class="form-group">
+                <label for="city">City of Birth</label>
+                <input type="text" id="city" placeholder="e.g. Mumbai, Delhi" required>
+            </div>
+
+            <div class="form-group">
+                <label for="mobile">Mobile Number</label>
+                <input type="tel" id="mobile" placeholder="10-digit number" pattern="[0-9]{10}" required>
+            </div>
+
+            <button type="submit" id="submitBtn">Generate Horoscope</button>
+        </form>
+
+        <div class="loader" id="loader">
+            <span></span><span></span><span></span>
+            <p>Consulting the Stars...</p>
+        </div>
+
+        <div id="result-container">
+            <div class="horoscope-card">
+                <h3 id="userName"></h3>
+                <p id="predictionText"></p>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
